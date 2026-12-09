@@ -1,10 +1,10 @@
 ATURMYDUIT END USER LICENSE AGREEMENT
-Version 1.0 — 2026
+Version 1.0, 2026
 
 Copyright © 2026 s4ndrism. All rights reserved.
 
 The AturMyDuit software (the "App"), including its source code, assets, design,
-logo, and accompanying documentation, is licensed — not sold — to you. By
+logo, and accompanying documentation, is licensed, not sold, to you. By
 installing or using the App, you agree to the terms below. If you do not
 agree, do not install or use the App.
 
@@ -56,8 +56,8 @@ agree, do not install or use the App.
 
 8. LIMITATION OF LIABILITY
    To the maximum extent permitted by law, the copyright holder is not liable
-   for any direct, indirect, incidental, special, or consequential damages —
-   including lost data or profits — arising from the use of or inability to
+   for any direct, indirect, incidental, special, or consequential damages,
+   including lost data or profits, arising from the use of or inability to
    use the App.
 
 9. TERMINATION

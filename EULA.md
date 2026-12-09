@@ -1,12 +1,12 @@
 LISENSI PENGGUNAAN PERANGKAT LUNAK ATURMYDUIT
-Versi 1.0 — 2026
+Versi 1.0, 2026
 
 Hak cipta © 2026 s4ndrism. Seluruh hak dilindungi undang-undang.
 
 Versi bahasa Inggris dari lisensi ini tersedia di berkas `LICENSE.en`.
 
 Perangkat lunak AturMyDuit ("Aplikasi"), termasuk kode program, aset, desain,
-logo, dan dokumentasi yang menyertainya, dilisensikan kepada Anda — bukan
+logo, dan dokumentasi yang menyertainya, dilisensikan kepada Anda, bukan
 dijual. Dengan memasang atau memakai Aplikasi, Anda menyetujui ketentuan di
 bawah ini. Jika Anda tidak menyetujui, jangan pasang atau pakai Aplikasi.
 
@@ -64,7 +64,7 @@ bawah ini. Jika Anda tidak menyetujui, jangan pasang atau pakai Aplikasi.
 8. BATASAN TANGGUNG JAWAB
    Sejauh diizinkan hukum, pemilik hak cipta tidak bertanggung jawab atas
    kerugian langsung, tidak langsung, insidental, khusus, atau konsekuensial
-   — termasuk kehilangan data atau keuntungan — yang timbul dari pemakaian
+   termasuk kehilangan data atau keuntungan, yang timbul dari pemakaian
    atau ketidakmampuan memakai Aplikasi.
 
 9. PENGHENTIAN
